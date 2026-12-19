@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "1.4.10",
-  "apkUrl": "https://github.com/sunup0921-dev/sky-weather-releases/raw/main/SkyWeather-v1.4.10.apk",
-  "notes": "雲境天氣 1.4.10 更新說明\n\n- 天氣圖示新增 10 組（共 30 組）：等距立體、浮世繪、終端機磷光、工程藍圖、十字繡、彩色玻璃、極光柔光、黑板粉筆、點描派、黑金裝飾。新的排在圖示風格最前面，App 和桌面小工具都能選。\n- 全部畫面更順：App 第一次開、第一次捲動和切頁時不再邊跑邊準備，減少一頓一頓的感覺。\n- 摺疊機內外螢幕橫向時，手機導航鍵在左側或右側也改成實色，背景圖不再透到導航鍵底下。\n- 包含 1.4.9：首頁背景動畫和資訊圖地圖分層重畫更順，風場流動小線條約加倍。"
+  "versionCode": 35,
+  "versionName": "1.4.11",
+  "apkUrl": "https://github.com/sunup0921-dev/sky-weather-releases/raw/main/SkyWeather-v1.4.11.apk",
+  "notes": "雲境天氣 1.4.11 更新說明\n\n- 首頁卡頓修正：停在首頁時「往下滑」小提示的浮動動畫，會讓整頁卡片每秒重畫幾十次，現在只移動提示本身。\n- 上下捲動、左右切換地點時，首頁不再每動一下就整頁重新排版，捲動更順。"
 }
