@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "1.4.11",
-  "apkUrl": "https://github.com/sunup0921-dev/sky-weather-releases/raw/main/SkyWeather-v1.4.11.apk",
-  "notes": "雲境天氣 1.4.11 更新說明\n\n- 首頁卡頓修正：停在首頁時「往下滑」小提示的浮動動畫，會讓整頁卡片每秒重畫幾十次，現在只移動提示本身。\n- 上下捲動、左右切換地點時，首頁不再每動一下就整頁重新排版，捲動更順。"
+  "versionCode": 36,
+  "versionName": "1.4.12",
+  "apkUrl": "https://github.com/sunup0921-dev/sky-weather-releases/raw/main/SkyWeather-v1.4.12.apk",
+  "notes": "雲境天氣 1.4.12 更新說明\n\n- 收藏地點不再常出現「上次資料（連不上，先顯示舊資料）」：Open-Meteo 的請求改成全 App 排隊、一次最多 2 個，被擋時會自動等一下再試。\n- 資訊圖切換圖層更快：打開資訊圖後，會在背景先把雨量站、氣溫站、紫外線、PM2.5、雷達、最新雲圖抓好，切過去就有資料。\n- 雲圖播放更快開始：手機裡已經存的雲圖先播，不用等全部下載完。"
 }
