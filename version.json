@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "1.4.22",
-  "apkUrl": "https://github.com/sunup0921-dev/sky-weather-releases/raw/main/SkyWeather-v1.4.22.apk",
-  "notes": "雲境天氣 1.4.22 更新說明\n\n- 雷達會在背景自動存：每小時存一張，打開雷達圖時過去 48 小時大多已經在手機上，不用等下載。\n- 提醒：Wi-Fi 和行動數據都會下載，每張約 9MB，一天約 214MB。\n- 雷達存在手機的圖改成「最近 2 小時全留、更早每小時留一張」，過去 48 小時的整點圖不會被先刪掉。"
+  "versionCode": 47,
+  "versionName": "1.4.23",
+  "apkUrl": "https://github.com/sunup0921-dev/sky-weather-releases/raw/main/SkyWeather-v1.4.23.apk",
+  "notes": "雲境天氣 1.4.23 更新說明\n\n- 資訊圖所有橫向顯示比例（手機橫放、一般摺疊外／內橫、寬摺疊外／內橫、平板橫），台灣預設位置往右調整至畫面約 65% 處，避開左下時間軸與操作列，不再太靠左。\n- 直向顯示比例與地圖縮放大小維持不變；點右下定位鍵可隨時回到這個預設位置。"
 }
