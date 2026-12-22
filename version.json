@@ -1,6 +1,6 @@
 {
-  "versionCode": 53,
-  "versionName": "1.5.3",
-  "apkUrl": "https://github.com/sunup0921-dev/sky-weather-releases/raw/main/SkyWeather-v1.5.3.apk",
-  "notes": "雲境天氣 1.5.3 更新說明\n\n- 新增停班停課通知：你的位置和收藏地點的縣市發布停班停課時跳出通知，晚上也會通知（設定可關）\n- 颱風頁可同時勾選多國預測路線，選項移到地圖下方\n- 暴風圈可看「全程範圍」，一眼看出會掃過哪些地方，也可切回「僅當下」\n- 看不懂的公告不會亂通知；實際停班停課請以縣市政府公告為準"
+  "versionCode": 54,
+  "versionName": "1.5.4",
+  "apkUrl": "https://github.com/sunup0921-dev/sky-weather-releases/raw/main/SkyWeather-v1.5.4.apk",
+  "notes": "雲境天氣 1.5.4 更新說明\n\n- 颱風「全程範圍」暴風圈加深並加上邊線，一眼看得出掃過哪些地方\n- 淺色主題的藍色按鈕改成白字，比較好讀\n- 地圖右上角說明圖示在大字體下不再被切掉\n- 歷史颱風頁說明各國預測路線要到哪裡看"
 }
