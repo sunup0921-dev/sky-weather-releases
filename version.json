@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "1.5.5",
-  "apkUrl": "https://github.com/sunup0921-dev/sky-weather-releases/raw/main/SkyWeather-v1.5.5.apk",
-  "notes": "雲境天氣 1.5.5 更新說明\n\n- 資訊圖的陸地補完整，縮小後不再出現被切成直角的海岸線\n- 台灣雲圖外圍接上同時間的東亞衛星圖，不再只有中間一塊（手機還沒存到同時間東亞圖的時段，外圍顯示地圖底色）\n- 風、氣溫、降雨預報的外圍改用真正的預報資料，不再是拉長的條紋\n- 地圖縮小和拖曳會停在有資料的範圍，切換圖層時畫面不會跳\n- 雷達範圍以外的地方會壓暗並標示，不會誤看成沒下雨"
+  "versionCode": 56,
+  "versionName": "1.5.6",
+  "apkUrl": "https://github.com/sunup0921-dev/sky-weather-releases/raw/main/SkyWeather-v1.5.6.apk",
+  "notes": "雲境天氣 1.5.6 更新說明\n\n- 資訊圖時間軸新增 1×／2× 播放速度\n- 台灣雲圖播放時不再忽然出現方框\n- 沒有存到雲圖的時段會標成無資料，時間標示更準確\n- 播放時時間軸面板不再忽高忽低\n- 雷達頁「雷達範圍外」文字不再被按鈕蓋住\n- 颱風地圖恢復成 1.5.4 的樣子"
 }
