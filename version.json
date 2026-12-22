@@ -1,6 +1,6 @@
 {
-  "versionCode": 54,
-  "versionName": "1.5.4",
-  "apkUrl": "https://github.com/sunup0921-dev/sky-weather-releases/raw/main/SkyWeather-v1.5.4.apk",
-  "notes": "雲境天氣 1.5.4 更新說明\n\n- 颱風「全程範圍」暴風圈加深並加上邊線，一眼看得出掃過哪些地方\n- 淺色主題的藍色按鈕改成白字，比較好讀\n- 地圖右上角說明圖示在大字體下不再被切掉\n- 歷史颱風頁說明各國預測路線要到哪裡看"
+  "versionCode": 55,
+  "versionName": "1.5.5",
+  "apkUrl": "https://github.com/sunup0921-dev/sky-weather-releases/raw/main/SkyWeather-v1.5.5.apk",
+  "notes": "雲境天氣 1.5.5 更新說明\n\n- 資訊圖的陸地補完整，縮小後不再出現被切成直角的海岸線\n- 台灣雲圖外圍接上同時間的東亞衛星圖，不再只有中間一塊（手機還沒存到同時間東亞圖的時段，外圍顯示地圖底色）\n- 風、氣溫、降雨預報的外圍改用真正的預報資料，不再是拉長的條紋\n- 地圖縮小和拖曳會停在有資料的範圍，切換圖層時畫面不會跳\n- 雷達範圍以外的地方會壓暗並標示，不會誤看成沒下雨"
 }
