@@ -1,6 +1,0 @@
-{
-  "versionCode": 57,
-  "versionName": "1.5.7",
-  "apkUrl": "https://github.com/sunup0921-dev/sky-weather-releases/raw/main/SkyWeather-v1.5.7.apk",
-  "notes": "雲境天氣 1.5.7 更新說明\n\n- 雷達圖拿掉虛線框和灰底，恢復完整畫面\n- 颱風頁地圖補上完整陸地，縮小或拖曳時不再被切成直線\n- 颱風頁右上角的經度數字不再被說明圖示蓋住"
-}
